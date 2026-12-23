@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">CarPlay Clock</string>
+    <string name="service_description">Starts the local CarPlay audio correction after the head unit boots.</string>
+</resources>
